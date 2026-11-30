@@ -49,10 +49,10 @@
 {% else %}
 <p>No package structure available.</p>
 {% endif %}
-<a class="btn btn--sm btn--light-blue mb-40" href="{% url 'update-tree' %}?object_list={{object.pk}}">{% if object.tree %}Update{% else %}Fetch{% endif %} Package Structure</a>
+<a class="btn btn--sm btn--light-blue" href="{% url 'update-tree' %}?object_list={{object.pk}}">{% if object.tree %}Update{% else %}Fetch{% endif %} Package Structure</a>
 
 <fieldset>
-  <legend><h2>Assign Rights</h2></legend>
+  <legend><h2 class="mt-40">Assign Rights</h2></legend>
   {% for statement in rights_statements %}
     <div class="input-group">
       <input
