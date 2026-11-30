@@ -26,11 +26,6 @@
     width: 15%;
 }
 
-.table--package-list input[type=checkbox] {
-    width: unset;
-    margin-left: 10px;
-}  
-
 .modal__overlay {
     display: none;
 }
@@ -43,8 +38,20 @@ form {
     display: inline;
 }
 
-.checkbox--rights {
-    width: auto;
+fieldset {
+    margin: 0;
+}
+
+fieldset legend:has(> h2) {
+    margin-bottom: 0;
+}
+
+fieldset legend h2 {
+    text-transform: none;
+}
+
+.table--package-list .checkbox + label {
+    height: 16px;
 }
 
 .modal--small {
@@ -58,19 +65,10 @@ form {
     margin-top: 0;
 }
 
-dt:before {
-    content: "";
-    display: block;
-}
-
-dt {
-    display: inline;
-    font-weight: bold;
-}
-
-dd {
-    display: inline;
-    margin-left: 5px;
+@media screen and (min-width: 1024px) {
+    .summary-list {
+        width: 50%;
+    }
 }
 
 video {
