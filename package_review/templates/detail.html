@@ -4,12 +4,12 @@
 
 {% block content %}
 {% if object.type == object.AUDIO %}
-<audio class="audio--detail mb-20" controls preload="auto" autobuffer aria-label="Audio of {{object.title}}">
+<audio class="audio--detail mb-40" controls preload="auto" autobuffer aria-label="Audio of {{object.title}}">
     <source src="{{asset_url}}" type="audio/mpeg">
     Your browser does not support the audio tag.
 </audio>
 {% elif object.type == object.VIDEO %}
-<video class="video--detail mb-20" controls aria-label="Video of {{object.title}}">
+<video class="video--detail mb-40" controls aria-label="Video of {{object.title}}">
     <source src="{{asset_url}}" type="video/mp4">
     Your browser does not support the video tag.
 </video>

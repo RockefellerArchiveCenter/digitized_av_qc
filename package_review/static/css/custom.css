@@ -79,18 +79,16 @@ fieldset legend h2 {
     margin-top: 0;
 }
 
+.audio--detail,
+.video--detail {
+    display: block;
+    width: 100%;
+}
+
 @media screen and (min-width: 1024px) {
-    .summary-list {
+    .summary-list,
+    .audio--detail,
+    .video--detail {
         width: 50%;
     }
-}
-
-video {
-    width: 50%;
-    max-height: 100%;
-}
-
-.audio--detail {
-    width: 50%;
-    min-width: 450px;
 }
