@@ -1,8 +1,6 @@
 {% extends 'base.html' %}
 
-{% block h1_title %}
-{{object.title}} ({{object.av_number}})
-{% endblock %}
+{% block h1_title %}{% block title %}{{object.title}} ({{object.av_number}}){% endblock %}{% endblock %}
 
 {% block content %}
 {% if object.type == object.AUDIO %}
