@@ -3,14 +3,12 @@
 {% block h1_title %}{% block title %}Assign Rights and Approve Items{% endblock %}{% endblock %}
 
 {% block content %}
-<div>
-    <h2>Selected Items to Approve</h2>
-    <ul>
-        {% for object in object_list %}
-        <li>{{object}}</li>
-        {% endfor %}
-    </ul>
-</div>
+<h2>Selected Items to Approve</h2>
+<ul>
+    {% for object in object_list %}
+    <li>{{object}}</li>
+    {% endfor %}
+</ul>
 <fieldset>
     <legend><h2>Choose one or more rights statements to apply to items</h2></legend>
     {% for statement in rights_statements %}
