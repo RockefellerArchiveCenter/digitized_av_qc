@@ -85,7 +85,7 @@ fieldset legend h2 {
     width: 100%;
 }
 
-@media screen and (min-width: 1024px) {
+@media screen and (min-width: 64em) {
     .summary-list,
     .audio--detail,
     .video--detail {
