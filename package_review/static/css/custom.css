@@ -92,3 +92,27 @@ fieldset legend h2 {
         width: 50%;
     }
 }
+
+/* Table Sort Styles */
+.table--package-list th button {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+}
+
+.table--package-list th:not([aria-sort]) button span::after {
+    content: "↕";
+}
+
+.table--package-list th[aria-sort="ascending"] button span::after {
+    content: "↑";
+}
+
+.table--package-list th[aria-sort="descending"] button span::after {
+    content: "↓";
+}
