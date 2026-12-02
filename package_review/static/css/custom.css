@@ -1,3 +1,17 @@
+.btn--list {
+    justify-content: center;
+    margin-bottom: 8px;
+    width: 100%;
+
+    @media screen and (min-width: 36.25em) {
+        width: auto;
+    }
+
+    @media screen and (min-width: 64em) {
+        margin-bottom: 0;
+    }
+}
+
 .table thead th:nth-child(1) {
     width: 10%;
 }
@@ -26,11 +40,6 @@
     width: 15%;
 }
 
-.table--package-list input[type=checkbox] {
-    width: unset;
-    margin-left: 10px;
-}  
-
 .modal__overlay {
     display: none;
 }
@@ -43,8 +52,20 @@ form {
     display: inline;
 }
 
-.checkbox--rights {
-    width: auto;
+fieldset {
+    margin: 0;
+}
+
+fieldset legend:has(> h2) {
+    margin-bottom: 0;
+}
+
+fieldset legend h2 {
+    text-transform: none;
+}
+
+.table--package-list .checkbox + label {
+    height: 16px;
 }
 
 .modal--small {
@@ -58,27 +79,40 @@ form {
     margin-top: 0;
 }
 
-dt:before {
-    content: "";
+.audio--detail,
+.video--detail {
     display: block;
+    width: 100%;
 }
 
-dt {
-    display: inline;
-    font-weight: bold;
+@media screen and (min-width: 64em) {
+    .summary-list,
+    .audio--detail,
+    .video--detail {
+        width: 50%;
+    }
 }
 
-dd {
-    display: inline;
-    margin-left: 5px;
+/* Table Sort Styles */
+.table--package-list th button {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
 }
 
-video {
-    width: 50%;
-    max-height: 100%;
+.table--package-list th:not([aria-sort]) button span::after {
+    content: "↕";
 }
 
-.audio--detail {
-    width: 50%;
-    min-width: 450px;
+.table--package-list th[aria-sort="ascending"] button span::after {
+    content: "↑";
+}
+
+.table--package-list th[aria-sort="descending"] button span::after {
+    content: "↓";
 }
