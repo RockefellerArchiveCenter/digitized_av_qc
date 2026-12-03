@@ -1,5 +1,25 @@
 # Changelog
 
+## [1.0.11](https://github.com/RockefellerArchiveCenter/digitized_av_qc/compare/v1.0.10...v1.0.11) (2026-12-02)
+
+
+### Bug Fixes
+
+* add accessible name to embedded media players ([41c18aa](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/41c18aa0b92315264ead3c7b3a1e39f81b587a5d))
+* add accessible names to package selection checkbox inputs ([2d33d54](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/2d33d542fbf420136dcfb7e18c5689ae9e8d0e8e))
+* add unique page titles ([8a164b0](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/8a164b0b5a53d30eefda4f7f87c819cf62dd225a))
+* align spacing above assign rights section for all screen sizes ([49efd7b](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/49efd7bc2e5db28b321b9da8776a4a6e8e9365b3))
+* allow media players to reflow on small/magnified screens ([6ae3f84](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/6ae3f84a3681833c60071ee3729d2beab758cb41))
+* cleanup unused or invalid markup ([765b111](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/765b111ba39fbdaeb7639154d4f1267829d449ac))
+* correctly define undated_object when fetching data from AS ([293d579](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/293d5795db0273f22b035858f769a0fa5c4ca689))
+* don't use pixels for media query ([27288f2](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/27288f2609e506c95b433a5731b83a783daf270d))
+* give reject dialog a unique title id so it is announced correctly ([6720577](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/67205775a56d115e195a12a3994cf43459db4392))
+* improve btn layout responsiveness for small/magnified screens ([6224e53](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/6224e531a3437808af4e51fcb88b5a982c890555))
+* place package structure btn inside heading, add more space ([28c9d2a](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/28c9d2ac047f6faafcddcc5401c8d1a9cc5e76ba))
+* replace sortable table script with one that is keyboard/screenreader accessible ([1ac22cd](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/1ac22cda4f397504ccb5514d622672ef6f9f1d2e))
+* use btn style from rac style library ([b96ac83](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/b96ac8308aae857d435ec6e6836520ae78c752af))
+* use summary list and checkbox fieldsets to follow RAC style library conventions ([2fa6c3d](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/2fa6c3dc431d89e75e51895a5644e45db42f8054))
+
 ## [1.0.10](https://github.com/RockefellerArchiveCenter/digitized_av_qc/compare/v1.0.9...v1.0.10) (2026-11-19)
 
 
