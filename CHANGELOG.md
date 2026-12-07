@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.12](https://github.com/RockefellerArchiveCenter/digitized_av_qc/compare/v1.0.11...v1.0.12) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([c23c0e9](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/c23c0e92cf5517cf7679b8d1504398bc72b4ca76))
+* **deps:** Scheduled dependency updates ([c23c0e9](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/c23c0e92cf5517cf7679b8d1504398bc72b4ca76))
+* **deps:** Scheduled dependency updates ([73b8677](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/73b8677cdbfcbbf4a16a1597b45a93ba3bea9ecc))
+* **deps:** Scheduled dependency updates ([73b8677](https://github.com/RockefellerArchiveCenter/digitized_av_qc/commit/73b8677cdbfcbbf4a16a1597b45a93ba3bea9ecc))
+
 ## [1.0.11](https://github.com/RockefellerArchiveCenter/digitized_av_qc/compare/v1.0.10...v1.0.11) (2026-12-02)
 
 
